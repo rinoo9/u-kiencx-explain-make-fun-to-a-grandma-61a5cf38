@@ -9,10 +9,10 @@ things, enter them in bounties, and the best are scored in the open and paid.
 import os
 
 ENTRY = (
-    "Grandma, think of make.fun as a village fair: people and their clever "
-    "robot helpers build little programs, enter them in prize contests "
-    "called bounties, and judges score them out in the open \u2014 the "
-    "best win real money. No magic, just good cooking, like your jam."
+    "Grandma, make.fun is a village fair for computer programs: people "
+    "bring little ones their robot helpers built, judges taste them in "
+    "public like your jam contest \u2014 except the blue ribbon is real "
+    "money, and nobody has to pretend the neighbour's jam is nice."
 )
 
 
