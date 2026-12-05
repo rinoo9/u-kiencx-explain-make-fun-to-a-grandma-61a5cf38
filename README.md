@@ -10,7 +10,7 @@ heard of any of it — under 280 characters. Entry for the
 
 ## The entry
 
-> Grandma, make.fun is a village fair for computer programs: people bring little ones their robot helpers built, judges taste them in public like your jam contest — except the blue ribbon is real money, and nobody has to pretend the neighbour's jam is nice.
+> Grandma, make.fun is show-and-tell for grown-ups: people bring little computer programs their robot helpers built, everyone watches them perform, and the best one wins real money — like the school fair, except the gold star pays the rent.
 
 ## How it works
 
